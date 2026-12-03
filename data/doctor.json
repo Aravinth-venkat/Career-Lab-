@@ -1,1 +1,1 @@
-{"bad":[],"warn":["Job data is 6 hours old."],"info":{"jobs":2575,"open":1930,"ageHours":6,"duplicateIds":0,"clips":2406,"sitemap":236},"t":1796170859538}
+{"bad":["Job data is 14 hours old. The 3-hourly update is not running."],"warn":[],"info":{"jobs":2510,"open":1801,"ageHours":14,"duplicateIds":0,"clips":2406,"sitemap":226},"t":1796276128207}
