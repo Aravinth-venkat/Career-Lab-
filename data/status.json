@@ -1,1 +1,1 @@
-{"updated":1796417195668,"boards":65,"boardsOk":64,"skipped":1,"failed":[],"discovered":0,"described":7,"verified":0,"expiredNow":0,"withoutText":30,"probed":0,"open":1547,"closed":977,"alert":null}
+{"updated":1796436278981,"boards":65,"boardsOk":62,"skipped":1,"failed":["wd:nvidia~wd5~NVIDIAExternalCareerSite 429","wd:fmr~wd1~FidelityCareers 429"],"discovered":0,"described":21,"verified":22,"expiredNow":0,"withoutText":35,"probed":0,"open":1544,"closed":968,"alert":null}
