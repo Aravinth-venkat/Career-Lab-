@@ -1,1 +1,1 @@
-{"bad":[],"warn":[],"info":{"jobs":2382,"open":1490,"ageHours":1,"duplicateIds":0,"clips":2406,"sitemap":223},"t":1796937652112}
+{"bad":[],"warn":["Job data is 11 hours old."],"info":{"jobs":2292,"open":1488,"ageHours":11,"duplicateIds":0,"clips":2406,"sitemap":209},"t":1797027873560}
