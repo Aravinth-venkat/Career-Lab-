@@ -1,1 +1,1 @@
-{"updated":1797681535309,"boards":65,"boardsOk":64,"skipped":0,"failed":["gh:thoughtworks 404"],"discovered":0,"described":21,"verified":12,"expiredNow":0,"withoutText":18,"probed":0,"open":1718,"closed":673,"alert":null}
+{"updated":1797687313348,"boards":65,"boardsOk":62,"skipped":1,"failed":["wd:wf~wd1~WellsFargoJobs 429","wd:fmr~wd1~FidelityCareers 429"],"discovered":0,"described":9,"verified":2,"expiredNow":0,"withoutText":5,"probed":0,"open":1724,"closed":666,"alert":null}
