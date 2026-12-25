@@ -1,1 +1,1 @@
-{"updated":1798219415209,"boards":65,"boardsOk":58,"skipped":2,"failed":["wd:intel~wd1~External 429","wd:paypal~wd1~jobs 429","wd:cisco~wd5~Cisco_Careers 429","wd:wf~wd1~WellsFargoJobs 429","wd:fmr~wd1~FidelityCareers 429"],"discovered":0,"described":3,"verified":60,"expiredNow":0,"withoutText":5,"probed":0,"open":1597,"closed":571,"alert":null}
+{"updated":1798224133284,"boards":65,"boardsOk":62,"skipped":2,"failed":["wd:wf~wd1~WellsFargoJobs 429"],"discovered":0,"described":0,"verified":2,"expiredNow":0,"withoutText":5,"probed":0,"open":1621,"closed":543,"alert":null}
