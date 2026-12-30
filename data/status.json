@@ -1,1 +1,1 @@
-{"updated":1798587168760,"boards":65,"boardsOk":63,"skipped":2,"failed":[],"discovered":0,"described":7,"verified":0,"expiredNow":0,"withoutText":8,"probed":0,"open":1585,"closed":373,"alert":null}
+{"updated":1798599596984,"boards":65,"boardsOk":60,"skipped":2,"failed":["wd:adobe~wd5~external_experienced 429","wd:nvidia~wd5~NVIDIAExternalCareerSite 429","wd:cisco~wd5~Cisco_Careers 429"],"discovered":0,"described":9,"verified":56,"expiredNow":0,"withoutText":7,"probed":0,"open":1598,"closed":365,"alert":null}
